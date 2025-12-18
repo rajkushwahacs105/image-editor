@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: var(--bg-main);
+  color: var(--text-primary);
+  overflow: hidden;
+}
+
+/* Layout */
+.editor {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  height: 100vh;
+}
+
+/* Left tools panel */
+.tools {
+  background: var(--bg-panel);
+  border-right: 1px solid var(--border);
+  padding: 20px;
+}
+
+.tools h2 {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+/* Upload button */
+.upload-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, #1a1f2e, #121521);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  margin-bottom: 20px;
+}
+
+.upload-btn:hover {
+  background: linear-gradient(135deg, #20263a, #181c2b);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px rgba(79, 140, 255, 0.25);
+}
+
+.upload-btn:active {
+  transform: scale(0.97);
+}
+
+.upload-icon {
+  font-size: 18px;
+  color: var(--accent);
+}
+
+.upload-text {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Tools */
+.tool {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+  gap: 6px;
+}
+
+.tool input[type="range"] {
+  appearance: none;
+  height: 4px;
+  background: var(--border);
+  border-radius: 999px;
+  outline: none;
+}
+
+.tool input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: var(--accent);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Canvas */
+.canvas {
+  background: radial-gradient(circle at center, #1a1f2e, #0b0d12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.canvas img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}

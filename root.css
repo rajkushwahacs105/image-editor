@@ -1,0 +1,14 @@
+:root {
+  --bg-main: #0b0d12;
+  --bg-panel: #121521;
+  --bg-hover: #1b2030;
+
+  --text-primary: #e9ecf1;
+  --text-muted: #9aa0af;
+
+  --border: #242a3a;
+  --accent: #4f8cff;
+
+  --radius: 12px;
+  --shadow: 0 20px 60px rgba(0,0,0,0.8);
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark Image Editor</title>
+
+  <link rel="stylesheet" href="root.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="editor">
+
+    <!-- LEFT PANEL -->
+    <aside class="tools">
+
+      <h2>Image Editor</h2>
+
+      <!-- Upload Button -->
+      <label class="upload-btn">
+        <input type="file" id="imageInput" accept="image/*" hidden />
+        <span class="upload-icon">📁</span>
+        <span class="upload-text">Upload Image</span>
+      </label>
+
+      <!-- Tools -->
+      <label class="tool">
+        Brightness
+        <input type="range" id="brightness" min="-100" max="100" value="0">
+      </label>
+
+      <label class="tool">
+        Contrast
+        <input type="range" id="contrast" min="0" max="200" value="100">
+      </label>
+
+    </aside>
+
+    <!-- RIGHT PANEL -->
+    <main class="canvas">
+      <img id="imagePreview" alt="Preview Image" />
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
