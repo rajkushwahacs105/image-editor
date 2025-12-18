@@ -12,14 +12,12 @@ body {
   overflow: hidden;
 }
 
-/* Layout */
 .editor {
   display: grid;
   grid-template-columns: 280px 1fr;
   height: 100vh;
 }
 
-/* Left tools panel */
 .tools {
   background: var(--bg-panel);
   border-right: 1px solid var(--border);
@@ -32,7 +30,6 @@ body {
   margin-bottom: 18px;
 }
 
-/* Upload button */
 .upload-btn {
   display: flex;
   align-items: center;
@@ -66,7 +63,6 @@ body {
   font-weight: 500;
 }
 
-/* Tools */
 .tool {
   display: flex;
   flex-direction: column;
@@ -93,7 +89,7 @@ body {
   cursor: pointer;
 }
 
-/* Canvas */
+
 .canvas {
   background: radial-gradient(circle at center, #1a1f2e, #0b0d12);
   display: flex;
